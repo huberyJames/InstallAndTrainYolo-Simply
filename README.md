@@ -80,8 +80,20 @@ yolo train model=yolo11s.pt data=data.yaml epochs=100 imgsz=1280
 
 5. 预测：
 
+#单张图片检测
 ```powershell
 yolo predict model=runs/detect/train/weights/best.pt source=你的图片.jpg
+
+yolo predict model=yolo11n.pt source=bus.jpg
+
+yolo segment predict model=yolo11s-seg.pt source=bus.jpg
+```
+
+#文件夹检测
+```powershell
+yolo predict model=yolo11n.pt source=./images
+
+yolo segment predict model=yolo11s-seg.pt source=./images
 ```
 
 ## 文档索引
