@@ -79,6 +79,7 @@ yolo train model=yolo11s.pt data=data.yaml epochs=100 imgsz=1280
 最佳权重在 `runs\detect\train\weights\best.pt`（分割为 `runs\segment\train\`）。
 
 5. 预测：
+
 #单张图片检测
 ```powershell
 yolo predict model=runs/detect/train/weights/best.pt source=你的图片.jpg
