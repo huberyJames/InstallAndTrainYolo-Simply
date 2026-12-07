@@ -32,7 +32,7 @@ pip install ultralytics -i https://pypi.tuna.tsinghua.edu.cn/simple
 yolo checks
 
 # 5. 跑一次检测测试
-yolo predict model=yolov8n.pt source="https://ultralytics.com/images/bus.jpg"
+yolo predict model=yolo11n.pt source="https://ultralytics.com/images/bus.jpg"
 ```
 
 > 注意：GPU 版 torch **不能用清华 PyPI 镜像**（镜像上的 Windows 包是 CPU 版），国内加速要用阿里云专门的 GPU wheel 镜像 `https://mirrors.aliyun.com/pytorch-wheels/cu130`，装完确认版本号带 `+cu130` 后缀。
