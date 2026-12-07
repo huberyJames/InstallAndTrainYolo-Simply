@@ -59,7 +59,7 @@ mydata/
 3. 编写 `data.yaml`：
 
 ```yaml
-path: D:/YLN/mydata
+path: D:/mydata
 train: images/train
 val: images/val
 names:
