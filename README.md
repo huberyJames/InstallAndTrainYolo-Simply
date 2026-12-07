@@ -83,6 +83,12 @@ yolo train model=yolo11s.pt data=data.yaml epochs=100 imgsz=1280
 ```powershell
 yolo predict model=runs/detect/train/weights/best.pt source=你的图片.jpg
 ```
+```powershell
+yolo predict model=yolo11n.pt source=bus.jpg
+```
+```powershell
+yolo segment predict model=yolo11s-seg.pt source=bus.jpg
+```
 
 ## 文档索引
 
