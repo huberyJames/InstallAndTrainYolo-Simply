@@ -91,6 +91,7 @@ yolo segment predict model=yolo11s-seg.pt source=bus.jpg
 #文件夹检测
 ```powershell
 yolo predict model=yolo11n.pt source=./images
+
 yolo segment predict model=yolo11s-seg.pt source=./images
 ```
 
