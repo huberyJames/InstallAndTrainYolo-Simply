@@ -6,7 +6,7 @@
 
 - 系统：Windows 10 / 11（64 位）
 - Python：3.10 或 3.11（推荐 3.11）
-- 环境管理：Python 自带 `venv`
+- 环境管理：pycharm使用 Python创建环境会自带 venv，无需安装 Conda
 - GPU（可选）：NVIDIA 显卡 + CUDA 13.x 驱动，训练速度比 CPU 快几十倍
 
 ## 快速开始
