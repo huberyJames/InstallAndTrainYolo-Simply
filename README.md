@@ -1,6 +1,6 @@
 # YOLO 本地部署与训练（Windows 10 / 11）
 
-本项目整理了在 Windows 上本地部署 YOLO（Ultralytics）并训练自定义数据集的完整流程，包含环境搭建、数据标注格式、训练与预测，无需安装 Conda。
+本项目整理了在 Windows 上本地部署 YOLO（Ultralytics）并训练自定义数据集的完整流程，包含环境搭建、数据标注格式、训练与预测，无需安装 Conda。适合于短期使用
 
 ## 环境要求
 
