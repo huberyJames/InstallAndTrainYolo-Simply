@@ -19,7 +19,7 @@ import cv2
 # ★ 点 Run 直接运行的配置（命令行传参优先）
 # ---------------------------------------------------------------------------
 RUN_MODEL = "best.pt"                # 模型路径
-RUN_IMAGE = r"D:\YLN\hat_yibiao\test\1.jpg"   # 单张图片路径
+RUN_IMAGE = r"D:\YLN\hat_yibiao\yibiao_hat_testimg\yibiao2.jpg"   # 单张图片路径
 
 
 def parse_args():
