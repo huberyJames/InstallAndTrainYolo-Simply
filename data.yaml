@@ -2,12 +2,14 @@ path: D:/YLN/hat_yibiao
 train: images/train
 val: images/val
 
-nc: 7
+nc: 9
 names:
-  0: Temp
-  1: MPa
-  2: "\u25B3P"
-  3: flowmeter
-  4: transmitter
-  5: pointer
-  6: tick_main
+  0: "Temp"
+  1: "MPa"
+  2: "△P"
+  3: "flowmeter"
+  4: "transmitter"
+  5: "pointer"
+  6: "tick_main"
+  7: "helmet"
+  8: "person"
