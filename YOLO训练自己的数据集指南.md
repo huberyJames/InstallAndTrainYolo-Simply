@@ -101,17 +101,18 @@ labelImg
 path: D:/YLN/hat_yibiao
 train: images/train
 val: images/val
+
+nc: 9
 names:
-  0: Temp
-  1: MPa
-  2: △P
-  3: flowmeter
-  4: transmitter
-  5: pointer
-  6: tick_main
-  7: vest
-  8: gloves
-  9: helmet
+  0: "Temp"
+  1: "MPa"
+  2: "△P"
+  3: "flowmeter"
+  4: "transmitter"
+  5: "pointer"
+  6: "tick_main"
+  7: "helmet"
+  8: "person"
 ```
 
 要点：
